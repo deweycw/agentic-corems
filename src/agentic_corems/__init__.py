@@ -8,9 +8,12 @@ from agentic_corems.models.uncertainty import (
     ScoringConfig,
 )
 from agentic_corems.models.results import AssignmentAnalysis
+from agentic_corems.agent.orchestrator import OrchestratorResult, run_agentic_analysis
 
 __all__ = [
     "analyze_mass_spectrum",
+    "run_agentic_analysis",
+    "OrchestratorResult",
     "IsotopologueFate",
     "IsotopologueFateRecord",
     "IntrinsicUncertaintyScore",
